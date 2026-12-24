@@ -78,7 +78,7 @@ We develop DPLM based on the [ByProt](https://github.com/BytedProtein/ByProt). T
 
 ```bash
 # clone project
-git clone --recursive https://url/to/this/repo/dplm.git
+git clone --recursive https://github.com/NJUNLP/DPLM.git
 cd dplm
 
 # create conda virtual environment
